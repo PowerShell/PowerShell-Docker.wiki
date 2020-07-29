@@ -38,4 +38,5 @@ Install-Module -Name Pester -Force -SkipPublisherCheck
 Running an ARM image in QEMU is not supported.  
 This in a .NET Core requirement.
 https://github.com/dotnet/dotnet-docker/blob/b311acc7317d56f0ad16cc17b45d552503871bc4/samples/dotnetapp/README.md#build-an-image-for-arm32-and-arm64
-![image](https://user-images.githubusercontent.com/10873629/88831409-28e1db00-d184-11ea-98ae-780ecd688e0b.png)
+
+> You can build ARM32 and ARM64 images on x64 machines, but you will not be able to run them. Docker relies on QEMU for this scenario, which isn't supported by .NET Core. You must test and run .NET Core images on actual hardware for the given processor type. A common pattern for this situation is building on x64, pushing images to a registry, and then pulling the image from an ARM device.
