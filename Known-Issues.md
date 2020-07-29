@@ -32,3 +32,10 @@ Install-Module -Name Pester -Force -SkipPublisherCheck
 ```
 
 [user-subsystem-issue](https://github.com/Microsoft/Virtualization-Documentation/blob/live/virtualization/windowscontainers/quick-start/Insider-Known-Issues.md#build-16237)
+
+#### ARM and Qemu not supported
+
+Running an ARM image in QEMU is not supported.  
+This in a .NET Core requirement.
+https://github.com/dotnet/dotnet-docker/blob/b311acc7317d56f0ad16cc17b45d552503871bc4/samples/dotnetapp/README.md#build-an-image-for-arm32-and-arm64
+![image](https://user-images.githubusercontent.com/10873629/88831409-28e1db00-d184-11ea-98ae-780ecd688e0b.png)
