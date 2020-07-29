@@ -6,6 +6,14 @@
 
 There is no `-verb` on the `Start-Process` cmdlet.
 
+### ARM and Qemu not supported
+
+Running an ARM image in QEMU is not supported.  
+This in a .NET Core requirement.
+https://github.com/dotnet/dotnet-docker/blob/b311acc7317d56f0ad16cc17b45d552503871bc4/samples/dotnetapp/README.md#build-an-image-for-arm32-and-arm64
+
+> You can build ARM32 and ARM64 images on x64 machines, but you will not be able to run them. Docker relies on QEMU for this scenario, which isn't supported by .NET Core. You must test and run .NET Core images on actual hardware for the given processor type. A common pattern for this situation is building on x64, pushing images to a registry, and then pulling the image from an ARM device.
+
 ## NanoServer Release Notes
 
 ### General
@@ -33,10 +41,3 @@ Install-Module -Name Pester -Force -SkipPublisherCheck
 
 [user-subsystem-issue](https://github.com/Microsoft/Virtualization-Documentation/blob/live/virtualization/windowscontainers/quick-start/Insider-Known-Issues.md#build-16237)
 
-#### ARM and Qemu not supported
-
-Running an ARM image in QEMU is not supported.  
-This in a .NET Core requirement.
-https://github.com/dotnet/dotnet-docker/blob/b311acc7317d56f0ad16cc17b45d552503871bc4/samples/dotnetapp/README.md#build-an-image-for-arm32-and-arm64
-
-> You can build ARM32 and ARM64 images on x64 machines, but you will not be able to run them. Docker relies on QEMU for this scenario, which isn't supported by .NET Core. You must test and run .NET Core images on actual hardware for the given processor type. A common pattern for this situation is building on x64, pushing images to a registry, and then pulling the image from an ARM device.
