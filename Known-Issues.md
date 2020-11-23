@@ -24,7 +24,7 @@ NanoServer is affected by changes to the user subsystem.  See [known issues with
 
 #### Only works with CurrentUser Scope
 
-Due to [known issues with the nano-server][user-subsystem-issue],
+Due to [known issues with the [nano-server][user-subsystem-issue],
 you must specify `-Scope CurrentUser` when using `Install-Module`.  Example:
 
 ```powershell
