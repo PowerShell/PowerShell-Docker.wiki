@@ -24,7 +24,7 @@ NanoServer is affected by changes to the user subsystem.  See [known issues with
 
 #### Only works with CurrentUser Scope
 
-Due to [known issues with the [nano-server][user-subsystem-issue],
+Due to [known issues with the [nano-server](https://github.com/Microsoft/Virtualization-Documentation/blob/live/virtualization/windowscontainers/quick-start/Insider-Known-Issues.md#build-16237),
 you must specify `-Scope CurrentUser` when using `Install-Module`.  Example:
 
 ```powershell
@@ -39,5 +39,5 @@ PowerShell get uses an API to verify signing that is unavailable on nanoserver. 
 Install-Module -Name Pester -Force -SkipPublisherCheck
 ```
 
-[user-subsystem-issue](https://github.com/Microsoft/Virtualization-Documentation/blob/live/virtualization/windowscontainers/quick-start/Insider-Known-Issues.md#build-16237)
+
 
