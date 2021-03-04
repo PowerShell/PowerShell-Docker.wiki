@@ -14,6 +14,10 @@ https://github.com/dotnet/dotnet-docker/blob/b311acc7317d56f0ad16cc17b45d5525038
 
 > You can build ARM32 and ARM64 images on x64 machines, but you will not be able to run them. Docker relies on QEMU for this scenario, which isn't supported by .NET Core. You must test and run .NET Core images on actual hardware for the given processor type. A common pattern for this situation is building on x64, pushing images to a registry, and then pulling the image from an ARM device.
 
+### WSMan does not work on most Linux images.
+
+Please see: https://github.com/MicrosoftDocs/PowerShell-Docs/issues/6491 
+
 ## NanoServer Release Notes
 
 ### General
