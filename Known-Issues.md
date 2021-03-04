@@ -18,6 +18,11 @@ https://github.com/dotnet/dotnet-docker/blob/b311acc7317d56f0ad16cc17b45d5525038
 
 Please see: https://github.com/MicrosoftDocs/PowerShell-Docs/issues/6491 
 
+Images know not to work:
+
+* lts-debian-10
+* preview (Linux version)
+
 ## NanoServer Release Notes
 
 ### General
