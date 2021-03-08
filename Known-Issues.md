@@ -23,6 +23,10 @@ Images know not to work:
 * lts-debian-10
 * preview (Linux version)
 
+#### Community Workaround
+
+Please see: https://github.com/jborean93/omi
+
 ## NanoServer Release Notes
 
 ### General
