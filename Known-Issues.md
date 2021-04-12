@@ -2,6 +2,25 @@
 
 ## PowerShell
 
+### Windows 20H2 Images and newer
+
+We have an infrastructure issue building 20H2 images and newer.  For more details see:  https://github.com/PowerShell/PowerShell-Docker/issues/552
+
+#### Work around
+
+Manually build the image you need.  
+
+* Preview
+  * Windows Server Core - https://github.com/PowerShell/PowerShell-Docker/tree/master/release/preview/windowsservercore20H2/docker
+  * NanoServer - https://github.com/PowerShell/PowerShell-Docker/tree/master/release/preview/nanoserver20H2
+* Stable
+  * Windows Server Core - https://github.com/PowerShell/PowerShell-Docker/tree/master/release/stable/windowsservercore20H2/docker
+  * NanoServer - https://github.com/PowerShell/PowerShell-Docker/tree/master/release/stable/nanoserver20H2/docker
+* LTS
+  * Windows Server Core - https://github.com/PowerShell/PowerShell-Docker/tree/master/release/lts/windowsservercore20H2/docker
+  * NanoServer - https://github.com/PowerShell/PowerShell-Docker/tree/master/release/lts/nanoserver20H2/docker
+
+
 ### `Start-Process`
 
 There is no `-verb` on the `Start-Process` cmdlet.
